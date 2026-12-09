@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:38:11Z",
+  "updated": "2026-12-09T15:39:06Z",
   "players": [
     "Aaron Daly",
     "Alan Mccarthy",
@@ -130,7 +130,8 @@
       "Jack Keane": 45703
     },
     "2026-12-09": {
-      "Conor": 45459
+      "Conor": 45459,
+      "Alan Mccarthy": 40964
     }
   }
 }
