@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:39:06Z",
+  "updated": "2026-12-09T15:40:03Z",
   "players": [
     "Aaron Daly",
     "Alan Mccarthy",
@@ -131,7 +131,12 @@
     },
     "2026-12-09": {
       "Conor": 45459,
-      "Alan Mccarthy": 40964
+      "Alan Mccarthy": 40964,
+      "Luke Merriman": 37418,
+      "Darragh O'Connor": 49190,
+      "Jack Keane": 46279,
+      "Aaron Daly": 47286,
+      "Jack Kelleher": 42240
     }
   }
 }
